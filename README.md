@@ -47,10 +47,7 @@ Welcome to my GitHub profile. I am passionate about programming, problem-solving
 ## Projects and Practice
 
 | Project | Description |
-|---|---|
-| [Inventory Management](https://github.com/ashefarnob/inventory) | Python-based inventory management practice |
-| Python Learning Journey | Daily Python programming practice |
-| NumPy Practice | Array creation, indexing, slicing, and operations |
+
 
 ---
 
