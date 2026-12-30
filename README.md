@@ -1,28 +1,80 @@
-# Mohtasim Ashef - Mobile Developer
+# Arnob | Aspiring AI/ML Engineer
 
-Hi there! 👋 I'm **Mohtasim Ashef**, a passionate **Mobile App Developer** currently working with **Flutter**. I specialize in building beautiful and performant cross-platform mobile applications that run natively on both **iOS** and **Android**.
+**Python Developer | Artificial Intelligence | Machine Learning**
 
-## 🚀 Technologies & Tools
+Welcome to my GitHub profile. I am passionate about programming, problem-solving, Artificial Intelligence, and Machine Learning. Currently, I am strengthening my programming fundamentals and developing practical skills through consistent coding and project development.
 
-- **Flutter** (Cross-platform Mobile App Development)
-- **Dart** (Programming Language for Flutter)
-- **Firebase** (Backend and Authentication)
-- **SQLite** (Local Database for Mobile Apps)
-- **RESTful APIs** (Integration with Backend Services)
-- **Git** (Version Control)
+---
 
-## 💻 Projects
+## About Me
 
-I love creating mobile applications and have worked on several personal and professional projects using Flutter. You can check out some of my repositories below:
+- Currently learning Python from fundamentals to advanced concepts.
+- Exploring Artificial Intelligence and Machine Learning.
+- Practicing NumPy, data manipulation, and computational thinking.
+- Developing programming projects to improve practical skills.
+- Focused on continuous learning and technical growth.
 
-- [Project 1](link-to-your-project)
-- [Project 2](link-to-your-project)
-- [Project 3](link-to-your-project)
+---
 
-## 📬 Contact
+## Technical Skills
 
-- **Email**: mohtasim.ashef@example.com
-- **LinkedIn**: [Mohtasim Ashef](https://www.linkedin.com/in/mohtasim-ashef)
-- **Twitter**: [@MohtasimAshef](https://twitter.com/MohtasimAshef)
+**Programming Languages**
+- Python
 
-Feel free to reach out if you're interested in collaborating or just want to chat about mobile development! 🚀
+**Libraries and Frameworks**
+- NumPy
+- Pandas (Learning)
+
+**Development Tools**
+- Visual Studio Code
+- Git
+- GitHub
+- Jupyter Notebook
+
+---
+
+## Currently Learning
+
+- Python Fundamentals
+- Object-Oriented Programming
+- Data Structures and Algorithms
+- NumPy and Array Operations
+- Data Analysis
+- Machine Learning Fundamentals
+
+---
+
+## Projects and Practice
+
+| Project | Description |
+|---|---|
+| [Inventory Management](https://github.com/ashefarnob/inventory) | Python-based inventory management practice |
+| Python Learning Journey | Daily Python programming practice |
+| NumPy Practice | Array creation, indexing, slicing, and operations |
+
+---
+
+## Learning Goals
+
+- Build a strong foundation in Python.
+- Improve logical thinking and problem-solving.
+- Develop practical skills in NumPy and Pandas.
+- Understand the mathematical foundations of Machine Learning.
+- Build real-world Data Analysis projects.
+- Develop Machine Learning projects.
+
+---
+
+## GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ashefarnob&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ashefarnob&layout=compact&theme=tokyonight)
+
+---
+
+## Personal Philosophy
+
+"Consistency, curiosity, and continuous improvement are the foundations of becoming a better developer."
+
+Thank you for visiting my profile.
